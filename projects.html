@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="proj-container" id="moreProjects">
+        <h1>Your One Stop Destination for Home Interiors </h1>
+        <p>From expert design to flawless installation — everything under one roof</p>
+
+        <div class="proj-flex">
+            <div class="flex1">
+                    <div class="f1-img1 img-box" data-project="kitchen">
+                        <img src="modular kitchen.jpg" alt="">
+                        <div class="works">
+                            <p>Modular Kitchen</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                    </div>
+                    <div class="f1-img2 img-box"  data-project="pooja">
+                        <img src="pooja unit.jpg" alt="">
+                        <div class="works">
+                            <p>Pooja Unit</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                    </div>
+            </div>
+            <div class="flex2">
+                <div class="f2-img1 img-box" data-project="wardrobe">
+                    <img src="wardrobe.jpg" alt="">
+                        <div class="works">
+                            <p>Modern Wardrobe</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                </div>
+                <div class="f2-img2 img-box" data-project="foyer">
+                    <img src="Foyer.jpg" alt="">
+                        <div class="works">
+                            <p>Foyer</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                </div>
+            </div>
+            <div class="flex3">
+                <div class="f3-img1 img-box" data-project="ceil">
+                    <img src="false ceiling.jpg" alt="">
+                        <div class="works">
+                            <p>False Ceiling</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                </div>
+                <div class="f3-img2 img-box" data-project="living">
+                    <img src="living room.jpg" alt="">
+                        <div class="works">
+                            <p>Living Room</p>
+                            <img src="up arrow.png" alt="">
+                        </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="project-modal" id="modal">
+        <div class="modal-content">
+            <img src="https://img.icons8.com/?size=100&id=9433&format=png&color=000000" alt="" id="closeBtn">
+  
+
+
+           <div class="modal-img">
+                <h2 id="title"></h2>
+                <img id="modalImg">
+           </div> 
+           <div class="description-part">
+                <p id="description"></p>
+            <button class="call">
+                <img src="https://img.icons8.com/?size=100&id=89265&format=png&color=000000" alt="">
+                <div>Call for Consultancy</div>
+            </button>
+           </div>
+
+
+        </div>
+    </div>
+
+    <script>
+
+        
+const cards=document.querySelectorAll(".img-box");
+
+const modal=document.getElementById("modal");
+
+const tit=document.getElementById("title");
+
+const description=document.getElementById("description");
+
+const imag=document.getElementById("modalImg");
+
+const closeBtn=document.getElementById("closeBtn");
+
+const projectData={
+    kitchen:{
+        title:"Modular Kitchen",
+        image:"modular kitchen.jpg",
+        desc:"Transforming spaces into elegant, functional, and personalized interiors that reflect your lifestyle. From modular kitchens and wardrobes to living rooms and false ceilings, we bring design, comfort, and quality together under one roof."
+    },
+
+    pooja:{
+        title:"Pooja Unit",
+        image:"pooja unit.jpg",
+        desc:"Creating beautiful interiors with smart designs, premium finishes, and thoughtful details. We turn every corner of your home into a space that feels stylish, comfortable, and uniquely yours."
+    },
+
+    wardrobe:{
+        title:"Wardrobe",
+        image:"wardrobe.jpg",
+        desc:"Elevate your living experience with sophisticated interiors crafted for style, functionality, and lasting impressions. Every design is thoughtfully created to bring beauty and harmony to your space."
+    },
+
+    foyer:{
+        title:"Foyer",
+        image:"Foyer.jpg",
+        desc:"Transforming spaces into elegant, functional, and personalized interiors that reflect your lifestyle. From modular kitchens and wardrobes to living rooms and false ceilings, we bring design, comfort, and quality together under one roof."
+    },
+
+    ceil:{
+        title:"False Ceiling",
+        image:"false ceilig.jpg",
+        desc:"Elevate your living experience with sophisticated interiors crafted for style, functionality, and lasting impressions. Every design is thoughtfully created to bring beauty and harmony to your space."
+    },
+
+    living:{
+        title:"Living Room",
+        image:"living room.jpg",
+        desc:"Creating beautiful interiors with smart designs, premium finishes, and thoughtful details. We turn every corner of your home into a space that feels stylish, comfortable, and uniquely yours."
+    },
+
+};
+
+cards.forEach(card=>{
+
+card.addEventListener("click",()=>{
+
+const project=card.dataset.project;
+
+tit.innerText=projectData[project].title;
+
+description.innerText=projectData[project].desc;
+
+imag.src=projectData[project].image;
+
+modal.style.display="block";
+
+});
+
+});
+
+closeBtn.onclick=()=>{
+modal.style.display="none";
+}
+    </script>
+</body>
+</html>

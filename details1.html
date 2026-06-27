@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f8f8f8;
+            color: #333;
+        }
+
+        .hero {
+
+            height: 70vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero img {
+
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay {
+
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .45);
+
+            display: flex;
+            align-items: end;
+            padding: 60px;
+        }
+
+        .overlay h1 {
+
+            font-size: 4rem;
+            color: white;
+        }
+
+        .container {
+
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 0;
+        }
+
+        .info {
+
+            gap: 60px;
+            margin-bottom: 80px;
+        }
+
+        .description h2 {
+
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .description p {
+
+            line-height: 1.8;
+            font-size: 18px;
+            color: #666;
+        }
+
+        .features {
+
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .features h2 {
+
+            margin-bottom: 25px;
+        }
+
+        .features ul {
+
+            list-style: none;
+        }
+
+        .features li {
+
+            padding: 15px 0;
+            font-size: 17px;
+        }
+
+        .gallery {
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery img {
+
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: .5s;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+
+            transform: scale(1.05);
+        }
+
+        .btn {
+
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 40px;
+            background: black;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: .4s;
+        }
+
+        .btn:hover {
+
+            transform: translateY(-5px);
+        }
+
+.arrow{
+  width: 25px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: max-content;
+}
+
+#detailDesc{
+    padding-top: 50px;
+}
+
+        @media(max-width:768px) {
+
+            .info {
+
+                grid-template-columns: 1fr;
+            }
+
+            .gallery {
+
+                grid-template-columns: 1fr;
+            }
+
+            .overlay h1 {
+
+                font-size: 2.5rem;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <img id="detailImg" src="proj2.jpg">
+
+        <div class="overlay">
+
+            <h1 id="detailTitle">
+                Modern Living
+            </h1>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="info">
+
+            <div class="description">
+
+                <h2>Project Overview</h2>
+
+                <p>At Laks Interiors, we turn ideas into beautifully designed spaces. From modern modular kitchens to luxurious living rooms and customized interiors, we blend creativity, quality, and craftsmanship to create spaces that inspire</p>
+
+            </div>
+
+            <div class="features">
+
+
+
+                <h2>Project Features</h2>
+
+                <ul style="list-style-type: circle;">
+
+                    <li>Premium Interior Finish</li>
+
+                    <li>Modern Design Elements</li>
+
+                    <li>Smart Space Planning</li>
+
+                    <li>Luxury Furniture Styling</li>
+
+                    <li>Custom Lighting Design</li>
+
+                    <li>Elegant Color Palette</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <h2 style="margin-bottom:30px;">
+            Project Gallery
+        </h2>
+
+        <div class="gallery">
+
+            <img src="proj1.jpg">
+
+            <img src="proj2.jpg">
+
+            <img src="heroimage.jpg">
+
+        </div>
+
+        <p id="detailDesc">
+
+                   Clean lines and elegant furnishings create a sophisticated atmosphere with modern aesthetics and luxurious living experience.
+
+                </p>
+
+                <a href="index.html" class="btn">
+                    <img src="https://img.icons8.com/?size=100&id=15815&format=png&color=ffffff" class="arrow" alt="">
+                    <div>Back To Projects</div> 
+                </a>
+
+    </div>
+
+</body>
+
+</html>
